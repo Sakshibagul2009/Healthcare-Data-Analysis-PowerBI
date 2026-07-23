@@ -219,3 +219,10 @@ This project demonstrates the process of transforming raw healthcare data into a
 
 The three dashboard pages provide insights into **patient demographics, hospital revenue, medical conditions, insurance distribution, admission trends, patient details, and billing performance**, demonstrating practical skills in data cleaning, transformation, analysis, visualization, and dashboard development.
 
+## 👩‍💻 Author
+
+**Sakshi Bagul**
+
+Aspiring Data Analyst | Power BI | SQL | Python | Excel
+
+⭐ Thank you for visiting my project!
